@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>
+      <i data-lucide="link"></i>
+      URL Shortener
+    </h1>
+    
+    <div class="input-section">
+      <input 
+        type="url" 
+        id="urlInput" 
+        placeholder="Enter your long URL here..."
+        required
+      >
+      <button id="shortenBtn">
+        <i data-lucide="scissors"></i>
+        Shorten
+      </button>
+    </div>
+
+    <div id="result" class="result hidden">
+      <div class="success-message">
+        <i data-lucide="check-circle"></i>
+        URL shortened successfully!
+      </div>
+      <div class="short-url-container">
+        <input type="text" id="shortUrl" readonly>
+        <button id="copyBtn">
+          <i data-lucide="copy"></i>
+          Copy
+        </button>
+      </div>
+      <div class="original-url">
+        Original: <span id="originalUrl"></span>
+      </div>
+    </div>
+
+    <div id="urlList" class="url-list">
+      <h2>Recent URLs</h2>
+      <div id="urlItems"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
